@@ -1,0 +1,661 @@
+{
+  "mean": 134916.4,
+  "results": [
+    {
+      "redirect_url": "https://www.adzuna.com/land/ad/5550606922?se=AiKoty7x8BGdfoFzTzBp5g&utm_medium=api&utm_source=15f78381&v=692CF79746CC52A3DCE30E4BD0DE4DE051822F46",
+      "salary_min": 56559.93,
+      "title": "Senior JavaScript Developer (React)",
+      "created": "2025-12-20T20:18:12Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTU1MDYwNjkyMiIsInMiOiJBaUtvdHk3eDhCR2Rmb0Z6VHpCcDVnIn0.QS0OIWAr6FgCnxpt2yb_QrUQSUpFID69q3aahc7biM0",
+      "location": {
+        "area": [
+          "US",
+          "New Jersey",
+          "Hudson County",
+          "Summit Avenue"
+        ],
+        "display_name": "Summit Avenue, Hudson County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "longitude": -74.026551,
+      "salary_is_predicted": "1",
+      "id": "5550606922",
+      "salary_max": 56559.93,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "EPAM Systems"
+      },
+      "latitude": 40.765611,
+      "description": "We are seeking a Senior JavaScript Developer with a focus on React to join our team. You will play a key role in designing and building applications that align with business goals and meet client needs. This position involves working closely with cross-functional teams to deliver high-quality software solutions. If you are experienced in JavaScript and eager to contribute to a dynamic environment, we encourage you to apply. Responsibilities  Analyze user requirements to inform and guide applica…"
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTU3NTg4MDM1NCIsInMiOiJBaUtvdHk3eDhCR2Rmb0Z6VHpCcDVnIn0.tSxrC5Rkr7dHKKjlph1cq4pSqEMldStcQYPn37iKHlY",
+      "location": {
+        "display_name": "Tysons Corner, Fairfax County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Virginia",
+          "Fairfax County",
+          "Tysons Corner"
+        ]
+      },
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "title": "Senior Frontend JavaScript Developer with Security Clearance",
+      "created": "2026-01-09T09:33:24Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.com/land/ad/5575880354?se=AiKoty7x8BGdfoFzTzBp5g&utm_medium=api&utm_source=15f78381&v=070C73447AF047073D5B64ED02C4361001AE71F6",
+      "salary_min": 184839.83,
+      "latitude": 38.934146,
+      "description": "Senior Frontend JavaScript Developer Our organization is a unique software development company based in McLean, Virginia, dedicated to providing top-tier solutions to defend the United States and its businesses. We are seeking a highly skilled and passionate Senior Frontend JavaScript Developer who embodies our commitment to excellence and is driven to \"do it right.\" This is a long-term opportunity for serious professionals who meet our stringent requirements and are eager to contribute to our …",
+      "salary_max": 184839.83,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Lyteforge Technologies LLC"
+      },
+      "id": "5575880354",
+      "salary_is_predicted": "1",
+      "longitude": -77.2217
+    },
+    {
+      "salary_is_predicted": "1",
+      "id": "5491247746",
+      "longitude": -76.726777,
+      "latitude": 39.11376,
+      "description": "Recro, a Certified Small Business, helps federal agencies achieve their goals through IT infrastructure, cybersecurity, DevOps, cloud services, and digital transformation. We prioritize innovation, employee growth, and a collaborative work environment, guided by our core value - to make a difference. Currently, Recro is seeking a motivated, career and customer oriented Software Engineer to join our team in Ft. Meade, MD. Clearance • TS/SCI (FS Poly) Overview/Responsibilities: * Endpoint Service…",
+      "salary_max": 107786,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Recro Corporation"
+      },
+      "title": "Software Engineer JavaScript Developer with Security Clearance",
+      "created": "2025-11-11T18:09:38Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.com/land/ad/5491247746?se=AiKoty7x8BGdfoFzTzBp5g&utm_medium=api&utm_source=15f78381&v=8CD12A76735D10CC0E61E8BFA6360D3387CA5641",
+      "salary_min": 107786,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTQ5MTI0Nzc0NiIsInMiOiJBaUtvdHk3eDhCR2Rmb0Z6VHpCcDVnIn0.hH2u6CmCYt43N9_kIxUwve8bA5fuUN4NR-THTG3mxac",
+      "location": {
+        "area": [
+          "US",
+          "Maryland",
+          "Anne Arundel County",
+          "Fort George G Meade"
+        ],
+        "display_name": "Fort George G Meade, Anne Arundel County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "category": {
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs"
+      }
+    },
+    {
+      "id": "5549919185",
+      "salary_is_predicted": "0",
+      "longitude": -122.466538,
+      "description": "JavaScript Developer - $90/hr Remote - Alignerr - Location: Remote About the job At Alignerr, we partner with the world’s leading AI research teams and labs to build and train cutting-edge AI models. Organization : Alignerr Position : JavaScript Developer Type : Hourly Contract Compensation : $60–$90 /hour Location : Remote Commitment : 10–40 hours/week Role Responsibilities (Training support will be provided) - Review and evaluate AI-generated JavaScript code for efficiency and ES6 standards. …",
+      "latitude": 37.798085,
+      "company": {
+        "display_name": "Alignerr",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "salary_max": 187200,
+      "created": "2025-12-20T12:27:13Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "JavaScript Developer",
+      "salary_min": 124800,
+      "redirect_url": "https://www.adzuna.com/land/ad/5549919185?se=AiKoty7x8BGdfoFzTzBp5g&utm_medium=api&utm_source=15f78381&v=72A3773188175F7287480EF70BDF0B009E1AA090",
+      "location": {
+        "area": [
+          "US",
+          "California",
+          "San Francisco"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "San Francisco, California"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTU0OTkxOTE4NSIsInMiOiJBaUtvdHk3eDhCR2Rmb0Z6VHpCcDVnIn0.wF3r6ZbY39WxTv3sLi0xZBlCKt4rOz7Xnmy_X8SCaaw",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      }
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiQWlLb3R5N3g4QkdkZm9GelR6QnA1ZyIsImkiOiI1NTY3NzkyMjkwIn0.UHGK-m4SK9YKREx8XUKdOU7Lr6viA0kK87SOqLP0qJA",
+      "location": {
+        "display_name": "Phoenix, Maricopa County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Arizona",
+          "Maricopa County",
+          "Phoenix"
+        ]
+      },
+      "redirect_url": "https://www.adzuna.com/details/5567792290?utm_medium=api&utm_source=15f78381",
+      "title": "JavaScript Developer",
+      "salary_max": 78705.62,
+      "company": {
+        "display_name": "Kaav Inc.",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "latitude": 33.449188,
+      "description": "We are seeking a skilled and motivated JavaScript Developer to play a crucial role in modernizing our internal productivity and scheduling applications. The successful candidate will be instrumental in rebuilding and replacing our existing legacy ColdFusion applications with modern, efficient, and user-friendly solutions using JavaScript and related technologies. This is an exciting opportunity to contribute directly to improving the department's workflow and efficiency on a contract basis. Res…",
+      "longitude": -112.0772,
+      "id": "5567792290",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "contract_type": "contract",
+      "salary_min": 78705.62,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-01-05T05:21:16Z",
+      "salary_is_predicted": "1"
+    },
+    {
+      "salary_is_predicted": "1",
+      "id": "5569722646",
+      "longitude": -121.9221,
+      "latitude": 37.3063,
+      "description": "Titile: JavaScript Developer Location: San Jose /Austin / Salt Lake City / Remote Duration: long term Responsibilities Develop and maintain internal web-applications and microservices Required qualifications Strong expertise in React framework Strong expertise in Node.js and JavaScript frameworks Strong understanding of HTML and CSS3 Good experience creating and using RESTful APIs Good experience writing automated tests Good experience with RDBMS and NoSQL Bachelor's degree and 7 years (or) a M…",
+      "salary_max": 120383.84,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "ACL Digital"
+      },
+      "title": "JavaScript Developer",
+      "created": "2026-01-06T06:20:53Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.com/details/5569722646?utm_medium=api&utm_source=15f78381",
+      "salary_min": 120383.84,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTU2OTcyMjY0NiIsInMiOiJBaUtvdHk3eDhCR2Rmb0Z6VHpCcDVnIn0.eo5-WJQE8x1M_IsICuH-J-YYKFIhOHuz-ArnnaGhJ6M",
+      "location": {
+        "area": [
+          "US",
+          "California",
+          "Santa Clara County",
+          "Campbell"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Campbell, Santa Clara County"
+      },
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      }
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2024-08-01T10:57:40Z",
+      "title": "JavaScript Developer",
+      "salary_min": 157983.27,
+      "redirect_url": "https://www.adzuna.com/details/4805355621?utm_medium=api&utm_source=15f78381",
+      "location": {
+        "area": [
+          "US",
+          "Illinois",
+          "Saint Clair County",
+          "Scott Air Force Base"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Scott Air Force Base, Saint Clair County"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNDgwNTM1NTYyMSIsInMiOiJBaUtvdHk3eDhCR2Rmb0Z6VHpCcDVnIn0.inQQtAIviSpUvW9qRMGlUuSncJmlPurOYsBaLqAP5oQ",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "salary_is_predicted": "1",
+      "id": "4805355621",
+      "longitude": -89.868148,
+      "description": "Job Title: Java Script Programmer Job Location: Scott Air Force Base, IL Salary: Competitive, Depends on Qualifications Clearance: Secret Travel: N/A Purpose People, Technology and Processes, LLC is seeking a Java Script Programmer to provide non-personal services for knowledge management to include database and system enhancements, administration, integration, operation, and training of Knowledge Management. Responsibilities include, but are not limited to: Develop, troubleshoot and maintain a…",
+      "latitude": 38.533561,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "People, Technology & Processes"
+      },
+      "salary_max": 157983.27
+    },
+    {
+      "redirect_url": "https://www.adzuna.com/details/4814547008?utm_medium=api&utm_source=15f78381",
+      "salary_min": 63792.73,
+      "title": "JavaScript Developer",
+      "created": "2024-08-07T08:01:10Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNDgxNDU0NzAwOCIsInMiOiJBaUtvdHk3eDhCR2Rmb0Z6VHpCcDVnIn0.xZtALVz0rQsYFozR80iIK-v_l8m1Z134Wr8I1T8Wbp0",
+      "location": {
+        "display_name": "US",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US"
+        ]
+      },
+      "salary_is_predicted": "1",
+      "id": "4814547008",
+      "salary_max": 63792.73,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Bitovi"
+      },
+      "description": "Us: We’re a JavaScript consulting company best known for JavaScriptMVC, CanJS, and Funcunit. We do training , provide expert consulting , and constantly improve our products — and we open-source everything. We also speak at and sponsor conferences like JSConf and jQuery Conference and organize JavaScript meetups all over the country. And now we’re looking for awesome people to join our team and help us build kick-ass web applications. You: We want smart and articulate people: someone who will i…"
+    },
+    {
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Digital Age Experts"
+      },
+      "salary_max": 66091.09,
+      "description": "Job Description We are looking for a Web Developer responsible for managing the interchange of data between the server and the users, as well as translating the UI/UX design wireframes to actual code that will produce the visual elements of the application. You will also design the overall architecture of the web application and evolve it to ensure maximum performance and stability. Responsibilities Design of the overall architecture of the web application Implementation of a robust set of serv…",
+      "latitude": 38.983721,
+      "longitude": -77.382758,
+      "salary_is_predicted": "1",
+      "id": "5413274929",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "location": {
+        "area": [
+          "US",
+          "Virginia",
+          "Fairfax County",
+          "Herndon"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Herndon, Fairfax County"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTQxMzI3NDkyOSIsInMiOiJBaUtvdHk3eDhCR2Rmb0Z6VHpCcDVnIn0._CRzMY07vCXcGdytJSkfL1AVvcYrUJ8Xfxi32ePehGM",
+      "salary_min": 66091.09,
+      "redirect_url": "https://www.adzuna.com/details/5413274929?utm_medium=api&utm_source=15f78381",
+      "created": "2025-09-23T20:50:30Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Javascript Developer"
+    },
+    {
+      "longitude": -76.726777,
+      "id": "5569672412",
+      "salary_is_predicted": "1",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "RBR-Technologies, Inc."
+      },
+      "salary_max": 134927.69,
+      "description": "Do you love having fun, building real camaraderie, and being part of a company that shows up for its community? At RBR, we combine mission-focused work with a people-first culture, competitive salaries, and a benefits package that actually makes life better. If you want to grow, contribute, and enjoy the journey along the way, join RBR! We are a small service-disabled veteran-owned information and technology business founded on the basic principle of delivering customer mission success. RBR-Tec…",
+      "latitude": 39.11376,
+      "salary_min": 134927.69,
+      "redirect_url": "https://www.adzuna.com/land/ad/5569672412?se=AiKoty7x8BGdfoFzTzBp5g&utm_medium=api&utm_source=15f78381&v=6A737897DB75FA71A9D4772FA8F278F05429B6A3",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-01-06T05:04:05Z",
+      "title": "Senior JavaScript Developer (Level 2 or 3) with Security Clearance",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "location": {
+        "display_name": "Fort George G Meade, Anne Arundel County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Maryland",
+          "Anne Arundel County",
+          "Fort George G Meade"
+        ]
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiQWlLb3R5N3g4QkdkZm9GelR6QnA1ZyIsImkiOiI1NTY5NjcyNDEyIn0.TQX2e7Loy3tSEf4mv1viLmIi308Zl5jJ3LPSLToLyA0"
+    },
+    {
+      "id": "5569672280",
+      "salary_is_predicted": "1",
+      "longitude": -76.726777,
+      "description": "Do you love having fun, building real camaraderie, and being part of a company that shows up for its community? At RBR, we combine mission-focused work with a people-first culture, competitive salaries, and a benefits package that actually makes life better. If you want to grow, contribute, and enjoy the journey along the way, join RBR! We are a small service-disabled veteran-owned information and technology business founded on the basic principle of delivering customer mission success. RBR-Tec…",
+      "latitude": 39.11376,
+      "company": {
+        "display_name": "RBR-Technologies, Inc.",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "salary_max": 124277.39,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-01-06T05:02:32Z",
+      "title": "Senior JavaScript Developer (Level 2 or 3) with Security Clearance",
+      "salary_min": 124277.39,
+      "redirect_url": "https://www.adzuna.com/land/ad/5569672280?se=AiKoty7x8BGdfoFzTzBp5g&utm_medium=api&utm_source=15f78381&v=69FE1221831AAC10A7025E3A5348C328A900A9E1",
+      "location": {
+        "area": [
+          "US",
+          "Maryland",
+          "Anne Arundel County",
+          "Fort George G Meade"
+        ],
+        "display_name": "Fort George G Meade, Anne Arundel County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTU2OTY3MjI4MCIsInMiOiJBaUtvdHk3eDhCR2Rmb0Z6VHpCcDVnIn0.FUCHySmdb7ROGh_31yszyTWpNky7slRFsIl-2hx5-vw",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      }
+    },
+    {
+      "title": "Senior JavaScript Developer",
+      "created": "2026-01-10T16:17:06Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.com/details/5578594336?utm_medium=api&utm_source=15f78381",
+      "salary_min": 104000,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTU3ODU5NDMzNiIsInMiOiJBaUtvdHk3eDhCR2Rmb0Z6VHpCcDVnIn0.cJSOQ7y5YJTqmOy1AGRRbdsifFsPIXbV8rLB8AmKz0A",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Dallas, Texas",
+        "area": [
+          "US",
+          "Texas",
+          "Dallas"
+        ]
+      },
+      "category": {
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs"
+      },
+      "salary_is_predicted": "0",
+      "id": "5578594336",
+      "longitude": -96.767002,
+      "latitude": 32.798895,
+      "description": "5 years of experience designing, developing, and implementing large-scale solutions in production environments. Able to design, develop, and maintain automated test frameworks using Cypress/Playwright for web and API testing. With Experience in testing applications built with JavaScript, TypeScript, Node.js, and GraphQL. Able to build and maintain integration with CI/CD pipelines to ensure reliable automated testing using Azure DevOps and GitHub actions.",
+      "salary_max": 112320,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Goldenpick Technologies"
+      }
+    },
+    {
+      "salary_is_predicted": "0",
+      "contract_time": "full_time",
+      "category": {
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2024-08-07T07:44:45Z",
+      "salary_min": 70000,
+      "description": "Junior JavaScript Developer, Full-Time, Salary $70K - $80K Minimum 1 year of work experience - Remote (US/Canada Residing people only, with work permit) About us: The Future of AI is Patterned We are a stealth-mode technology startup that is revolutionizing the way AI is used. Our platform uses pattern recognition to train AI models that are more accurate, efficient, and robust than ever before. We are backed by top investors, including Sequoia and Andreessen Horowitz, and we are hiring for alm…",
+      "latitude": 37.798085,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Patterned Learning AI"
+      },
+      "salary_max": 80000,
+      "id": "4814489669",
+      "longitude": -122.466538,
+      "location": {
+        "area": [
+          "US",
+          "California",
+          "San Francisco"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "San Francisco, California"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNDgxNDQ4OTY2OSIsInMiOiJBaUtvdHk3eDhCR2Rmb0Z6VHpCcDVnIn0.3cz5QxlbnCvd1gognlTasf1p1EeIgHNSTNV4YpwQ-AQ",
+      "title": "Junior JavaScript Developer",
+      "redirect_url": "https://www.adzuna.com/details/4814489669?utm_medium=api&utm_source=15f78381"
+    },
+    {
+      "redirect_url": "https://www.adzuna.com/details/5531576172?utm_medium=api&utm_source=15f78381",
+      "title": "JavaScript Developer - REMOTE",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTUzMTU3NjE3MiIsInMiOiJBaUtvdHk3eDhCR2Rmb0Z6VHpCcDVnIn0.t7nTwHw2PdVzT15kJjIrOGqaT1x_QOTXRmyYFY5yVzM",
+      "location": {
+        "area": [
+          "US",
+          "Virginia",
+          "Fairfax County",
+          "Burke"
+        ],
+        "display_name": "Burke, Fairfax County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "longitude": -77.298578,
+      "id": "5531576172",
+      "salary_max": 90646.48,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "TalentPartners"
+      },
+      "latitude": 38.75173,
+      "description": "Temp Your Day-to-Day: Design, build and support high performance, scalable and innovative frontend components Develop and optimize high performance desktop. mobile web, Smart TV applications Partner with our central video engineering teams to build, integrate and deploy high performance video players Work with our internal and external partners to develop, debug and deploy video delivery applications Help build a culture of good engineering processes and practices Work closely with other engine…",
+      "contract_type": "contract",
+      "salary_min": 90646.48,
+      "created": "2025-12-06T13:45:13Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "salary_is_predicted": "1"
+    },
+    {
+      "redirect_url": "https://www.adzuna.com/land/ad/5577339366?se=AiKoty7x8BGdfoFzTzBp5g&utm_medium=api&utm_source=15f78381&v=4122B51D4186F4622DB93567E662D058AFD8F872",
+      "salary_min": 100564.51,
+      "title": "ASP.net Microsoft .NET Experience Javascript Developer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-01-09T23:13:37Z",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiQWlLb3R5N3g4QkdkZm9GelR6QnA1ZyIsImkiOiI1NTc3MzM5MzY2In0.Ayu0pAD9JMKEECcNhSeWySQO-rEMvaPvlEytuP_I8nU",
+      "location": {
+        "area": [
+          "US",
+          "Wisconsin",
+          "Dane County",
+          "Madison"
+        ],
+        "display_name": "Madison, Dane County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "longitude": -89.3816,
+      "id": "5577339366",
+      "salary_is_predicted": "1",
+      "salary_max": 100564.51,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "COOLSOFT"
+      },
+      "latitude": 43.07611,
+      "description": "ASP.net Microsoft .NET Experience Javascript Developer (Jobs in Madison, WI) Requirement id 156579 Job title Developer Job location in Madison, WI Skills required System Development, System Analysis, Written And Oral Communication Skills, ASP.net Microsoft .NET Experience Javasc Open Date 08-Jan-2026 Close Date Job type Contract Duration 4 Months Compensation DOE Status requirement  Job interview type  Email Recruiter:coolsoft Job Description Developer: System Development, System Analysis, Writ…"
+    },
+    {
+      "company": {
+        "display_name": "Encora",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "salary_max": 113372.64,
+      "description": "About the Role We are seeking a skilled Full Stack JavaScript Developer to join our growing development team. You will be responsible for building, maintaining, and scaling modern web applications, working across both frontend and backend systems. This role involves close collaboration with designers, product managers, and other developers to deliver high-quality, performant, and scalable solutions. Key Responsibilities Design, develop, and maintain full stack web applications using JavaScript …",
+      "latitude": 39.77745,
+      "longitude": -86.109012,
+      "id": "5576793373",
+      "salary_is_predicted": "1",
+      "category": {
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs"
+      },
+      "location": {
+        "display_name": "Indianapolis, Marion County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Indiana",
+          "Marion County",
+          "Indianapolis"
+        ]
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTU3Njc5MzM3MyIsInMiOiJBaUtvdHk3eDhCR2Rmb0Z6VHpCcDVnIn0.TyxS93_MB83I0F_rbF8oKGMhTHCGJnSLym8eRs8ECdE",
+      "salary_min": 113372.64,
+      "redirect_url": "https://www.adzuna.com/land/ad/5576793373?se=AiKoty7x8BGdfoFzTzBp5g&utm_medium=api&utm_source=15f78381&v=EDF5D004EDCB2D1FB880A5C719C2D49272CD19AB",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-01-09T15:54:39Z",
+      "title": "Full Stack JavaScript Developer"
+    },
+    {
+      "longitude": -75.574677,
+      "id": "4804695146",
+      "company": {
+        "display_name": "Patterned Learning AI",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "salary_max": 70000,
+      "description": "JavaScript Developer (Entry Level), Full-Time, Salary $60K - $70K Minimum 1 year of work experience - Remote (US/Canada Residing people only, with work permit) About us: The Future of AI is Patterned We are a stealth-mode technology startup that is revolutionizing the way AI is used. Our platform uses pattern recognition to train AI models that are more accurate, efficient, and robust than ever before. We are backed by top investors, including Sequoia and Andreessen Horowitz, and we are hiring …",
+      "latitude": 42.522869,
+      "redirect_url": "https://www.adzuna.com/details/4804695146?utm_medium=api&utm_source=15f78381",
+      "title": "JavaScript Developer (Entry Level)",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "New York, US",
+        "area": [
+          "US",
+          "New York"
+        ]
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiQWlLb3R5N3g4QkdkZm9GelR6QnA1ZyIsImkiOiI0ODA0Njk1MTQ2In0.qgRE_0OhZAUC5d2VVQk9dP5DYxOKXoS6LQ1AhkuZydI",
+      "contract_time": "full_time",
+      "salary_is_predicted": "0",
+      "salary_min": 60000,
+      "created": "2024-08-01T05:38:26Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      }
+    },
+    {
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiQWlLb3R5N3g4QkdkZm9GelR6QnA1ZyIsImkiOiI1NTY3ODU1NzQ0In0.rhgrroyMaD0dplyMaec1yOs-ZZqsuNLv_g6L7-Lv4zw",
+      "location": {
+        "area": [
+          "US",
+          "Illinois",
+          "Cook County",
+          "Schiller Park"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Schiller Park, Cook County"
+      },
+      "redirect_url": "https://www.adzuna.com/details/5567855744?utm_medium=api&utm_source=15f78381",
+      "salary_min": 123054.51,
+      "title": "JavaScript Developer (Entry-Level)",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-01-05T06:21:35Z",
+      "salary_max": 123054.51,
+      "company": {
+        "display_name": "SynergisticIT",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "latitude": 41.9613,
+      "description": "Are you passionate about coding or technology and ready to make your mark in tech? For more than 15 years , SynergisticIT has been helping aspiring developers like you excel in the tech industry. We focus on equipping you with the skills and experience needed to not only secure a job but to thrive in your career! Why Partner with SynergisticIT? Customized inputs to achieve the desired output : designed with industry needs in mind, ensuring you're equipped with the most sought-after skills. Excl…",
+      "longitude": -87.8849,
+      "salary_is_predicted": "1",
+      "id": "5567855744"
+    },
+    {
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "created": "2025-09-30T15:12:26Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_min": 89620.93,
+      "contract_type": "contract",
+      "salary_is_predicted": "1",
+      "location": {
+        "area": [
+          "US",
+          "Maryland",
+          "Montgomery County",
+          "Bethesda"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Bethesda, Montgomery County"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTQyMjY2MTg3MiIsInMiOiJBaUtvdHk3eDhCR2Rmb0Z6VHpCcDVnIn0.5NpFIQdJjf6gbbE1v1mKyK6iBnAfWlrHLIsq8pSD99M",
+      "title": "JavaScript developer / Architect - Bethesda, MD",
+      "redirect_url": "https://www.adzuna.com/details/5422661872?utm_medium=api&utm_source=15f78381",
+      "description": "Title: Senior java script Developer / Architect Location: Bethesda, MD Duration: 3 Months Requirements Develop accurate and realistic design plans along with risk mitigation solutions Understand clients' business problems and to manage client relationships Collaborate with Information Architects and Designers to finalize the usability and feasibility of interface designs Guide integration and implementation of Front-End Interfaces across multiple platforms Optimize and manipulate graphics using…",
+      "latitude": 39.003888,
+      "company": {
+        "display_name": "Two95 International Inc.",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "salary_max": 89620.93,
+      "id": "5422661872",
+      "longitude": -77.105367
+    },
+    {
+      "redirect_url": "https://www.adzuna.com/land/ad/5549907548?se=AiKoty7x8BGdfoFzTzBp5g&utm_medium=api&utm_source=15f78381&v=C6AC9EE93F0601D555DFF34169B0E16CAE7C83D8",
+      "salary_min": 124800,
+      "title": "JavaScript Developer - AI Data Trainer",
+      "created": "2025-12-20T11:46:43Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTU0OTkwNzU0OCIsInMiOiJBaUtvdHk3eDhCR2Rmb0Z6VHpCcDVnIn0.J3UIg9P101dbKZFcIC97VQRUexgHNrmIDCEefR-R1gw",
+      "location": {
+        "area": [
+          "US",
+          "California",
+          "San Francisco"
+        ],
+        "display_name": "San Francisco, California",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "longitude": -122.466538,
+      "salary_is_predicted": "0",
+      "id": "5549907548",
+      "salary_max": 187200,
+      "company": {
+        "display_name": "Alignerr",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "latitude": 37.798085,
+      "description": "JavaScript Developer - $90/hr Remote - Alignerr - Location: Remote About the job At Alignerr, we partner with the world’s leading AI research teams and labs to build and train cutting-edge AI models. Organization : Alignerr Position : JavaScript Developer Type : Hourly Contract Compensation : $60–$90 /hour Location : Remote Commitment : 10–40 hours/week Role Responsibilities (Training support will be provided) - Review and evaluate AI-generated JavaScript code for efficiency and ES6 standards. …"
+    }
+  ],
+  "__CLASS__": "Adzuna::API::Response::JobSearchResults",
+  "count": 4886
+}
